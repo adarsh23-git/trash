@@ -1,0 +1,3 @@
+num_merges: 500
+input: data/raw/tiny.txt
+output: checkpoints/tokenizer.json

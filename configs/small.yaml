@@ -1,0 +1,30 @@
+# ~10M parameters. Use after Lesson 13 with a larger dataset.
+model:
+  vocab_size: 4096
+  block_size: 256
+  embedding_dim: 384
+  num_layers: 6
+  num_heads: 6
+  dropout: 0.1
+
+train:
+  batch_size: 32
+  max_steps: 20000
+  eval_interval: 500
+  eval_iters: 100
+  learning_rate: 0.0006
+  min_lr: 0.00006
+  warmup_steps: 500
+  weight_decay: 0.1
+  grad_clip: 1.0
+  patience: 20
+  seed: 1337
+
+data:
+  raw_path: data/raw/corpus.txt
+  processed_dir: data/processed
+  val_fraction: 0.05
+
+tokenizer:
+  num_merges: 3840
+  path: checkpoints/tokenizer_small.json
