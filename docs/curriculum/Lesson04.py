@@ -39,8 +39,8 @@ def manual_gradient(logits, targets):
         (softmax(logits) - one_hot(targets)) / N
     hint: F.one_hot(targets, num_classes=V).float()   Return shape (N, V)."""
     v=logits.shape[1]
-    avg_grad=F.one_hot(targets,num_classes=v).float()
-    return (stable_softmax(logits)-avg_grad)/logits.shape[0]
+    one_hot=F.one_hot(targets,num_classes=v).float()
+    return (stable_softmax(logits)-one_hot)/logits.shape[0]
 
 
 def temperature_softmax(logits, temperature):
