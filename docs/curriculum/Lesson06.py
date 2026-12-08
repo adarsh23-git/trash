@@ -121,7 +121,7 @@ def train_avg(ids, V, C=16, lr=0.05, steps=300, seed=0):
     opt=torch.optim.AdamW(model.parameters(),lr=lr,weight_decay=0.0)
     
     for i in range(steps):
-
+        
         pred=model(idx)
         loss=sequence_loss(pred,targets)
         if i==0:
