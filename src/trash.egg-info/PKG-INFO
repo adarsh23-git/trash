@@ -1,0 +1,17 @@
+Metadata-Version: 2.4
+Name: trash
+Version: 0.1.0
+Summary: A GPT language model built from scratch for learning
+Requires-Python: >=3.10
+Requires-Dist: torch>=2.2
+Requires-Dist: numpy
+Requires-Dist: pyyaml
+Requires-Dist: tqdm
+Provides-Extra: dev
+Requires-Dist: pytest; extra == "dev"
+Requires-Dist: ruff; extra == "dev"
+Requires-Dist: tensorboard; extra == "dev"
+Requires-Dist: matplotlib; extra == "dev"
+Provides-Extra: serve
+Requires-Dist: fastapi; extra == "serve"
+Requires-Dist: uvicorn; extra == "serve"
